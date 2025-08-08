@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 class="mb-4">Services</h1>
+<div class="row g-3">
+  {% for s in services %}
+  <div class="col-md-6">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">{{ s.name }}</h5>
+        <p class="card-text">{{ s.description or 'Quality logistics service.' }}</p>
+        <a class="btn btn-primary" href="/booking?service_id={{ s.id }}">Request Booking</a>
+      </div>
+    </div>
+  </div>
+  {% else %}
+  <div class="col-12"><div class="alert alert-info">No services added yet.</div></div>
+  {% endfor %}
+</div>
+{% endblock %}

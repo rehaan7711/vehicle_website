@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="text-center py-5">
+  <h1>Thank you!</h1>
+  <p>Your booking request has been received.</p>
+  <p><strong>Reference ID:</strong> #{{ booking_id }}</p>
+  <a href="/" class="btn btn-primary mt-3">Back to Home</a>
+</div>
+{% endblock %}
